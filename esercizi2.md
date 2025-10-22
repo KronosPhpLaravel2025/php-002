@@ -57,7 +57,6 @@ Utilizzando la logica appena appresa con l’operatore Modulo, scrivere un progr
 
 ## Esercizio 5
 
-## **ESERCIZIO 6**
 
 Dato il seguente Array:
 
